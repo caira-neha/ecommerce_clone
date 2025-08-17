@@ -1,0 +1,90 @@
+/*#main{
+    
+    height:350px;
+    width:150px;
+    border:2px solid black;
+    padding-left: 25px;
+}
+#red{
+    height:80px;
+    width:80px;
+    background-color: red;
+    border-radius:50%;
+    margin:20px;
+    
+}
+#orange{
+    height:80px;
+    width:80px;
+    background-color: orange;
+    border-radius:50%;
+    margin:20px;
+    
+}
+#green{
+    height:80px;
+    width:80px;
+    background-color: green;
+    border-radius:50%;
+    margin:20px;
+    
+}*/
+/*div{
+    width:100px;
+    height:100px;
+    margin:25px;
+    padding:25px;
+    display:inline-block;
+
+}
+#box1{
+    background-color: blue;
+
+}
+#box2{
+    background-color: green;
+
+}
+#box3{
+    background-color: red;
+
+}*/
+/*div{
+    height:100px;
+    width:100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}*/
+
+body{
+    text-align:center;
+
+}
+div{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border:2px solid black;
+}
+#container{
+    width:800px;
+    height: 300px;
+    display:flex;
+    flex-direction: row;
+}
+#box1{
+    background-color: aqua;
+}
+#box2{
+    background-color: pink;
+}
+#box3{
+    background-color: darkkhaki;
+}
+#box4{
+    background-color: indianred;
+}
+#box5{
+    background-color: slateblue;
+}
